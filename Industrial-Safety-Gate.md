@@ -1,0 +1,3 @@
+The safety gate is a fall protection equipment to the industrial employees for their protection. Safety Gate is easy to install and remove. [Industrial safety gate](https://caisafety.com/industrial-safety-gates/loading-dock-safety-gates) are used in factories where there are a lot of different people, or workers, doing a lot of different tasks throughout the day, they are also used in large loading docks. There are a number of different jobs being done on constructions sites and in factories, which means that there are a lot of people running around. This is why safety is the most important thing on sites of this nature, and why you will find many different, brightly coloured industrial safety gates installed where they are needed most.
+
+
