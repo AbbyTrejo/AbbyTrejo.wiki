@@ -1,0 +1,1 @@
+General industry experiences thousands of serious accidents each year from employees falling from or through roofs, platforms, ladders, scaffolds, and openings in floors or walls. CAIsafety provides the  to the employees so that they can use the safety equipment properly.
